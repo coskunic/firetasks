@@ -1,6 +1,5 @@
 node_modules/
 .expo/
-dist/
 npm-debug.*
 *.jks
 *.p8
@@ -9,16 +8,11 @@ npm-debug.*
 *.mobileprovision
 *.orig.*
 web-build/
-# expo router
-expo-env.d.ts
-
-
-
-ios
-android
+.env
+dist/
 
 # macOS
 .DS_Store
 
-# Temporary files created by Metro to check the health of the file watcher
-.metro-health-check*
+# pnpm
+pnpm-lock.yaml
