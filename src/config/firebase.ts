@@ -3,13 +3,13 @@ import { getAuth } from 'firebase/auth';
 import { getFirestore } from 'firebase/firestore';
 
 const firebaseConfig = {
-  apiKey: 'AIzaSyDR-pmGZzbR90hrWBZM9UWTZYNp4bvc3NE',
-  authDomain: 'firetasks-94820.firebaseapp.com',
-  projectId: 'firetasks-94820',
-  storageBucket: 'firetasks-94820.firebasestorage.app',
-  messagingSenderId: '125244715424',
-  appId: '1:125244715424:web:79966bfc7d7e46dd8374c5',
-  measurementId: 'G-HLXWJZ18NT',
+  apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY,
+  authDomain: process.env.EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN,
+  projectId: process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.EXPO_PUBLIC_FIREBASE_APP_ID,
+  measurementId: process.env.EXPO_PUBLIC_FIREBASE_MEASUREMENT_ID,
 };
 
 const app = initializeApp(firebaseConfig);
